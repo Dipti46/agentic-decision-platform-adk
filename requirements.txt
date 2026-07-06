@@ -1,0 +1,5 @@
+google-adk==2.3.0
+google-generativeai
+google-genai
+streamlit
+python-dotenv

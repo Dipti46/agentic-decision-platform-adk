@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.env
+
+.venv/
+venv/
+
+citizen_data.db
+
+.streamlit/
+
+.idea/
+.vscode/
+
+.DS_Store
