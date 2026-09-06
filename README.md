@@ -187,17 +187,6 @@ CitizenAI stores user information locally using SQLite. Personal information is 
 
 ---
 
-# 👥 Team
-
-**Team Name:** *[Your Team Name]*
-
-- Dipti Oraon
-- Member 2
-- Member 3
-- Member 4
-
----
-
 # 📄 License
 
 Developed for the **Google Cloud Agentic AI Day Hackathon**.
